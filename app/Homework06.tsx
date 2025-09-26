@@ -12,7 +12,6 @@ export default function Homework06() {
 
   return (
     <View>
-      <Text>B6</Text>
       <View style={styles.formContainer}>
         <TextInput
           style={styles.textInput}
