@@ -77,7 +77,6 @@ export default function Homework07() {
 
   return (
     <SafeAreaView style={styles.container}>
-      <Text style={styles.title}>B7</Text>
       <View>
         <Text style={styles.header}>Tạo tài khoản</Text>
 

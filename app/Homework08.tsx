@@ -12,7 +12,6 @@ export default function Homework08() {
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
   return (
     <View>
-      <Text>B8</Text>
       <View>
         <View>
           <Text>So mat hang trong gio :{cartItems.length}</Text>

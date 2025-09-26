@@ -22,7 +22,6 @@ export default function Homework04() {
 
   return (
     <SafeAreaView style={styles.container}>
-      <Text style={styles.title}>B4</Text>
       <View>
         <View>
           <Text style={styles.header}>Đăng nhập</Text>

@@ -19,7 +19,6 @@ export default function Homework05() {
 
   return (
     <SafeAreaView style={styles.container}>
-      <Text style={styles.title}>B5</Text>
       <View style={styles.section}>
         <Text style={styles.heading}>Chuyển đổi tiền tệ</Text>
       </View>

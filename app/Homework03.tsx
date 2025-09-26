@@ -7,9 +7,6 @@ export default function Homework03() {
 
   return (
     <View style={styles.container}>
-      <View>
-        <Text style={styles.title}>B3</Text>
-      </View>
       <View style={styles.content}>
         <View style={styles.iconWrapper}>
           {isBulbOn ? (
